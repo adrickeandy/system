@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ws://localhost:*">
+<title>HoloCore Mini</title>
+<style>
+html,body{margin:0;height:100%;background:transparent;overflow:hidden;user-select:none;font-family:ui-monospace,Menlo,Consolas,monospace}
+#w{position:absolute;inset:0;border:1px solid var(--c,#39ff7a);border-radius:10px;background:rgba(2,16,12,.84);box-shadow:0 0 14px var(--c,#39ff7a)}
+#d{position:absolute;left:0;right:0;top:0;height:16px;-webkit-app-region:drag;cursor:move;text-align:center;color:var(--c,#39ff7a);font-size:8px;letter-spacing:4px;line-height:16px;opacity:.7}
+canvas{position:absolute;left:0;top:16px;width:238px;height:114px;-webkit-app-region:no-drag}
+</style>
+</head>
+<body><div id="w"><div id="d">⋯ HOLOCORE ⋯</div><canvas id="c" width="238" height="114"></canvas></div>
+<script type="module" src="./src/mini.js"></script></body>
+</html>

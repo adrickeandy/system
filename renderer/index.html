@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ws://localhost:*">
+<title>HoloCore</title>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="marks"></div>
+<header id="hud">
+  <div id="ttl"><h1>HOLOCORE</h1><p id="host">PC MANAGER</p></div>
+  <nav id="bc"></nav>
+  <div id="tools">
+    <input id="q" placeholder="SEARCH  ( / )" autocomplete="off"><div id="sr"></div>
+    <button id="bBack" title="Back (Esc)">◀ BACK</button>
+    <button id="bPause" title="Pause live updates (Space)">❚❚</button>
+    <button id="bMini" title="Floating window">▭ MINI</button>
+  </div>
+</header>
+<aside id="view"><div class="vh"><span id="vt"></span></div><div class="vb"></div></aside>
+<div id="dock"></div>
+<div id="hint">CLICK A GLOWING POINT TO ZOOM IN · DRAG TO WHIRL · ESC TO GO BACK</div>
+<div id="toast"></div>
+<div id="modal"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
